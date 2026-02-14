@@ -1,0 +1,8 @@
+{
+  "name": "Zakerly - Your Intelligent Study Buddy",
+  "description": "An AI-powered study assistant that helps you learn from PDFs, videos, audio files, and text through an interactive conversational interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
